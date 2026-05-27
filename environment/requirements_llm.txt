@@ -1,0 +1,12 @@
+accelerate
+huggingface_hub
+protobuf
+sentencepiece
+torch
+transformers
+scikit-learn
+tqdm
+
+# Optional but recommended for multi-GPU local LLM inference.
+# Install separately if the CUDA/PyTorch stack is compatible:
+#   pip install vllm
